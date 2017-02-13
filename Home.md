@@ -18,12 +18,14 @@ In order to set up one HardwareHub, you will need the following:
 * 1 Raspberry Pi 3 (Note, the software should work on any version of Raspberry Pi but has only been tested on Raspberry Pi V3)  
 <img alt="Raspberry Pi" src="https://raw.githubusercontent.com/Autodesk/machine-collaboration-utility/master/Asset-Storage/Wiki/Installing-MCU/raspberry-pi.jpg" width="600">
 * 1 Raspberry Pi power supply  
-<img alt="Raspberry Pi Power Supply" src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Installing-MCU/power-supply.jpg?raw=true" width="600">Raspberry Pi Power Supply
-* 1 micro SD card, 4 gigabytes or larger and a micro SD card adapter.
+<img alt="Raspberry Pi Power Supply" src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Installing-MCU/power-supply.jpg?raw=true" width="600">
+* 1 micro SD card, 4 gigabytes or larger and a micro SD card adapter.  
+<img alt="Micro SD Card" src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Installing-MCU/sd-card.jpeg?raw=true" width="600">  
+* 1 ethernet cable  
+<img alt="Ethernet Cable" src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Installing-MCU/ethernet-cable.jpg?raw=true" width="600">
 
-* 1 ethernet cable
-
-* Access to a router with available ethernet ports (or connect via wifi (not covered in this wiki))
+* Access to a router with available ethernet ports (or connect via wifi (not covered in this wiki))  
+<img alt="Router" src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Installing-MCU/router.png?raw=true" width="600">
 
 * A hardware device that you want to control and any associated components. (i.e. A 3D printer, 3D printer power supply, a USB cable to connect a printer's firmware board to the Raspberry Pi)
 
@@ -32,13 +34,17 @@ Unzip the downloaded file.
 Install the unzipped "hardwarehub_vX.X.X.img" file onto a micro SD card.
 On Windows, you will use Win32DiskImager to write HardwareHub onto the SD card. Download this software here.
 Install the Win32DiskImager software. Be sure to create a desktop icon.
-When the software installation is complete, uncheck both "View Readme.txt" and "Launch Win32DiskImager".
+When the software installation is complete, uncheck both "View Readme.txt" and "Launch Win32DiskImager".  
+<img alt="Win32 Setup" src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Installing-MCU/win32.jpeg?raw=true" width="600">
 
-From your desktop, right-click on the "Win32DiskImager" icon and select "Run as administrator".
+From your desktop, right-click on the "Win32DiskImager" icon and select "Run as administrator".  
+<img alt="Run as admin" src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Installing-MCU/admin.png?raw=true" width="600">
 
 Open a File Explorer window. Take note of the available File Drives and their corresponding letters.
-
+<img alt="Open file explorer" src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Installing-MCU/file-explorer.jpeg?raw=true" width="600">
+<img alt="Available drives before" src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Installing-MCU/find-card.jpeg?raw=true" width="600">
 Insert your SD card. You should see the File Explorer window create an additional icon and corresponding letter.
+<img alt="SD Before and After" src="" width="600">
 
 In the Win32DiskImager software, select the letter that represents your SD Card. Make sure you have the correct drive for the SD card selected.
 
