@@ -29,43 +29,52 @@ In order to set up one HardwareHub, you will need the following:
 
 * A hardware device that you want to control and any associated components. (i.e. A 3D printer, 3D printer power supply, a USB cable to connect a printer's firmware board to the Raspberry Pi)
 
-Download the latest "HardwareHub" Raspberry Pi image from the "HardwareHub Releases" page.
-Unzip the downloaded file.
-Install the unzipped "hardwarehub_vX.X.X.img" file onto a micro SD card.
-On Windows, you will use Win32DiskImager to write HardwareHub onto the SD card. Download this software here.
-Install the Win32DiskImager software. Be sure to create a desktop icon.
-When the software installation is complete, uncheck both "View Readme.txt" and "Launch Win32DiskImager".  
+1. Download the latest "HardwareHub" Raspberry Pi image from the "HardwareHub Releases" page.
+2. Unzip the downloaded file.
+3. Install the unzipped "hardwarehub_vX.X.X.img" file onto a micro SD card.  
+--* On Windows, you will use Win32DiskImager to write HardwareHub onto the SD card. Download this software here.  
+--* Install the Win32DiskImager software. Be sure to create a desktop icon.  
+--* When the software installation is complete, uncheck both "View Readme.txt" and "Launch Win32DiskImager".  
 <img alt="Win32 Setup" src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Installing-MCU/win32.jpeg?raw=true" width="600">
 
-From your desktop, right-click on the "Win32DiskImager" icon and select "Run as administrator".  
+4. From your desktop, right-click on the "Win32DiskImager" icon and select "Run as administrator".  
 <img alt="Run as admin" src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Installing-MCU/admin.png?raw=true" width="600">
 
-Open a File Explorer window. Take note of the available File Drives and their corresponding letters.
-<img alt="Open file explorer" src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Installing-MCU/file-explorer.jpeg?raw=true" width="600">
-<img alt="Available drives before" src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Installing-MCU/find-card.jpeg?raw=true" width="600">
-Insert your SD card. You should see the File Explorer window create an additional icon and corresponding letter.
-<img alt="SD Before and After" src="" width="600">
+5. Open a File Explorer window.  
+<img alt="Open file explorer" src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Installing-MCU/file-explorer.jpeg?raw=true" width="600">  
 
-In the Win32DiskImager software, select the letter that represents your SD Card. Make sure you have the correct drive for the SD card selected.
+6. Take note of the available File Drives and their corresponding letters.  
+<img alt="Available drives before" src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Installing-MCU/find-sd-before.jpeg?raw=true" width="600">  
 
-Click on the folder icon and select the unzipped "hardwarehub_vX.X.X.img" file.
+7. Insert your SD card. You should see the File Explorer window create an additional icon and corresponding letter.  
+<img alt="SD Card After" src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Installing-MCU/find-sd-after.jpeg?raw=true" width="600">
 
-In the Win32 Disk Imager software, click on the "Write" button to write the HardwareHub software onto your SD card.
-Select "Yes" to confirm. Note, this will delete any files currently stored on the SD card.
-Writing the SD card image should take 5-10 minutes. Go grab some coffee and talk to your dog about the weather.
-When the process is complete, a dialog box will pop up saying "Write Successful". Click "Ok".
-Remove the SD card.
-(While powered down) insert the SD card into the Raspberry Pi.
+8. In the Win32DiskImager software, select the letter that represents your SD Card. Make sure you have the correct drive for the SD card selected.  
+<img alt="Select SD Card" src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Installing-MCU/select-card.jpeg?raw=true" width="600">  
 
-(While powered down) connect one side of your ethernet cable to the Raspberry Pi and the other side to your ethernet router.
+9. Click on the folder icon and select the unzipped "hardwarehub_vX.X.X.img" file.  
+<img alt="Select SD Card" src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Installing-MCU/select-image.jpeg?raw=true" width="600">  
 
-Connect power to your Raspberry Pi.
+10. In the Win32 Disk Imager software, click on the "Write" button to write the HardwareHub software onto your SD card.  
+11. Select "Yes" to confirm. Note, this will delete any files currently stored on the SD card. Writing the SD card image should take 5-10 minutes. Go grab some coffee and talk to your dog about the weather.
+12. When the process is complete, a dialog box will pop up saying "Write Successful". Click "Ok".  
+13. Remove the SD card.  
+14. (While powered down) insert the SD card into the Raspberry Pi.  
+<img alt="Insert SD to Raspberry Pi" src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Installing-MCU/insert-card.jpg?raw=true" width="600">  
 
-Wait 60 seconds for the Raspberry Pi to become available on the network.
-Download the application PuTTY here. We will use this application to log into the Raspberry Pi.
-Install the PuTTY application.
-Open the PuTTY application.
-Enter "hardwarehub.local" into the "Host Name (or IP address)" field and then click "Open".
+15. (While powered down) connect one side of your ethernet cable to the Raspberry Pi and the other side to your ethernet router.  
+<img alt="Plug Ethernet to Raspberry Pi" src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Installing-MCU/set-up-ethernet.jpg?raw=true" width="600">  
+<img alt="Plug Ethernet to Router" src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Installing-MCU/set-up-ethernet-2.jpg?raw=true" width="600">  
+
+16. Connect power to your Raspberry Pi.  
+<img alt="Plug in the Raspberry Pi" src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Installing-MCU/power-pi.jpg?raw=true" width="600">  
+
+17. Wait 60 seconds for the Raspberry Pi to become available on the network.  
+
+18. Download the application PuTTY [here](https://the.earth.li/~sgtatham/putty/latest/x86/putty-0.67-installer.msi). We will use this application to log into the Raspberry Pi.  
+19. Install the PuTTY application.
+20. Open the PuTTY application.
+21. Enter "hardwarehub.local" into the "Host Name (or IP address)" field and then click "Open".
  
 PuTTY will now open a terminal. If this is your first time connecting, your will be asked to approve a security certificate; go ahead and accept by hitting "enter". Once the terminal is up, it will prompt you for a user. Enter "pi" and then hit "enter".
 PuTTY will ask for a password. The default password is "raspberry". Enter this into the terminal.
