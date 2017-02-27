@@ -1,10 +1,10 @@
 <h3>Burning MCU onto an SD Card</h3>
 <ol>
-  <li>Downloadd the latest "HardwareHub" Raspberry Pi image from the "HardwareHub Releases" page.</li>
+  <li>Download the latest "MCU" Raspberry Pi image from the "MCU Releases" page.</li>
   <li>Unzip the downloaded file.</li>
-  <li>Install the unzipped "hardwarehub_vX.X.X.img" file onto a micro SD card.
+  <li>Install the unzipped "mcu_vX.X.X.img" file onto a micro SD card.
     <ul>
-      <li>On Windows, you will use Win32DiskImager to write HardwareHub onto the SD card. Download this software here.</li>
+      <li>On Windows, you will use Win32DiskImager to write MCU onto the SD card. Download this software here.</li>
       <li>Install the Win32DiskImager software. Be sure to create a desktop icon.</li>
       <li>
         <p>When the software installation is complete, uncheck both "View Readme.txt" and "Launch Win32DiskImager".</p>
@@ -51,14 +51,14 @@
     <br/>
   </li>
   <li>
-    <p>Click on the folder icon and select the unzipped "hardwarehub_vX.X.X.img" file.</p>
+    <p>Click on the folder icon and select the unzipped "mcu_vX.X.X.img" file.</p>
     <img alt="Select SD Card" src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Installing-MCU/select-image.jpeg?raw=true" width="500">
     <br/>
     <br/>
     <br/>
   </li>
   <li>
-    <p>In the Win32 Disk Imager software, click on the "Write" button to write the HardwareHub software onto your SD card.</p>
+    <p>In the Win32 Disk Imager software, click on the "Write" button to write the MCU software onto your SD card.</p>
   </li>
   <li>
     <p>Select "Yes" to confirm. Note, this will delete any files currently stored on the SD card. Writing the SD card image should take 5-10 minutes. Go grab some coffee and talk to your dog about the weather.</p>

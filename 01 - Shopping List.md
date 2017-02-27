@@ -1,6 +1,6 @@
 ### Shopping list
 
-<p>In order to set up one HardwareHub, you will need the following:</p>
+<p>In order to set up one MCU instance, you will need the following:</p>
 <ul>
   <li>
     <p>1 Raspberry Pi 3 (Note, the software should work on any version of Raspberry Pi but has only been tested on Raspberry Pi V3)</p>

@@ -44,4 +44,4 @@
   </li>
 </ol>
 
-### Your Raspberry Pi is now set up with HardwareHub!
+### Your Raspberry Pi is now set up with MCU!
