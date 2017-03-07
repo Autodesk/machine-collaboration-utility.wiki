@@ -1,10 +1,10 @@
 <h3>Burning MCU onto an SD Card</h3>
 <ol>
-  <li>Download the latest "MCU" Raspberry Pi image from the "MCU Releases" page.</li>
+  <li>Download the latest "MCU" Raspberry Pi image <a href="https://drive.google.com/open?id=0B7k-k73S74JBcVV0R2lOSEtLelE">here</a>.</li>
   <li>Unzip the downloaded file.</li>
   <li>Install the unzipped "mcu_vX.X.X.img" file onto a micro SD card.
     <ul>
-      <li>On Windows, you will use Win32DiskImager to write MCU onto the SD card. Download this software here.</li>
+      <li>On Windows, you will use Win32DiskImager to write MCU onto the SD card. Download this software <a href="https://sourceforge.net/projects/win32diskimager/files/latest/download">here</a>.</li>
       <li>Install the Win32DiskImager software. Be sure to create a desktop icon.</li>
       <li>
         <p>When the software installation is complete, uncheck both "View Readme.txt" and "Launch Win32DiskImager".</p>
