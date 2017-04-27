@@ -1,14 +1,17 @@
-In order to set up a multi-gantry 3D Printer system, each gantry's local coordinate system needs to be aligned to a universal coordinate system shared by all of the gantries. You can do this by using the offsetX, offsetY, and offsetZ settings of each gantry's dedicated page. Note, the jog interface and settings for each gantry are accessed through a Chrome browser window. Open up a browser tab for each gantry. We will start with bot1 at the URL http://bot1.local. Reminder: you must be connected to the same network as the gantrys' Raspberry Pis in order for the ".local" address to work.
+In order to set up a multi-gantry 3D Printer system, each gantry's local coordinate system needs to be aligned to a universal coordinate system shared by all of the gantries. You can do this by using the offsetX, offsetY, and offsetZ settings of each gantry. Note, the offset settings for each gantry are accessed through a Chrome browser window. We will start editing the settings for bot1, whose UI can be found at the URL http://bot1.local. Reminder: you must be connected to the same network as the gantrys' Raspberry Pis in order for the ".local" address to work.
 
 Here are the steps to coarsely align each gantry.
 
-Note: Fine alignment can be done later with a calibration print not included in the v 0.0.1 software release. Until that time you can either operate your system coarsely aligned, perform the below procedure with a higher degree of accuracy, or use your own method for fine gantry calibration.
+Note: These instructions cover the steps required for coarse alignment betwen gantries. Fine alignment procedures are hardware specific and not covered on this Wiki page.
 
 <ol>
   <li>Update the name of each gantry</li>
   <ol>
     <li>Each gantry must be renamed to match its appropriate "botX" name. This name must be identical to the hostname. i.e. if the gantry can be found at http://bot1.local, you must rename the gantry to "bot1".</li>
-    <li>Click on the gantry name in the interface. The name can be found just to the right of the plus sign on the user interface (see image below). In this case, at "http://bot1.local", click on "bot1".</li>
+    <li>
+      <p>Click on the gantry name in the interface. The name can be found just to the right of the plus sign on the user interface (see image below). In this case, at "http://bot1.local", click on "bot1".</p>
+      <img src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Multi-Bot-Calibration/Bot-List-1.png?raw=true"/>
+    </li>
     <li>From the HardwareHub user interface, select the gantry's "settings" tab.</li>
     <li>Change the name of your gantry to its appropriate "botX" label. In this example, we will be naming "bot1".</li>
     <li>Click "Update" to update the name of the gantry.</li>
