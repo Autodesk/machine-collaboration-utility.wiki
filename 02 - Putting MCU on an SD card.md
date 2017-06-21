@@ -1,6 +1,6 @@
 <h3>Burning MCU onto an SD Card</h3>
 <ol>
-  <li>Download the latest "MCU" Raspberry Pi image <a href="https://drive.google.com/open?id=0B7k-k73S74JBcVV0R2lOSEtLelE">here</a>.</li>
+  <li>Download the latest "MCU" Raspberry Pi image <a href="https://github.com/Autodesk/machine-collaboration-utility#download-the-raspberry-pi-image">here</a>.</li>
   <li>Unzip the downloaded file.</li>
   <li>Install the unzipped "mcu_vX.X.X.img" file onto a micro SD card.
     <ul>
