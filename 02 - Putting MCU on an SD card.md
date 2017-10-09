@@ -8,7 +8,7 @@
       <li>Install the Win32DiskImager software. Be sure to create a desktop icon.</li>
       <li>
         <p>When the software installation is complete, uncheck both "View Readme.txt" and "Launch Win32DiskImager".</p>
-        <img alt="Win32 Setup" src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Installing-MCU/win32.jpeg?raw=true" width="500">
+        <img alt="Win32 Setup" src="https://github.com/Autodesk/machine-collaboration-utility/blob/documentation/master/Asset-Storage/Wiki/Installing-MCU/win32.jpeg?raw=true" width="500">
         <br/>
         <br/>
         <br/>
@@ -17,42 +17,42 @@
   </li>
   <li>
     <p>From your desktop, right-click on the "Win32DiskImager" icon and select "Run as administrator".</p>
-    <img alt="Run as admin" src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Installing-MCU/admin.png?raw=true" width="400">
+    <img alt="Run as admin" src="https://github.com/Autodesk/machine-collaboration-utility/blob/documentation/master/Asset-Storage/Wiki/Installing-MCU/admin.png?raw=true" width="400">
     <br/>
     <br/>
     <br/>
   </li>
   <li>
     <p>Open a File Explorer window.</p>
-    <img alt="Open file explorer" src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Installing-MCU/file-explorer.jpeg?raw=true" width="400">
+    <img alt="Open file explorer" src="https://github.com/Autodesk/machine-collaboration-utility/blob/documentation/master/Asset-Storage/Wiki/Installing-MCU/file-explorer.jpeg?raw=true" width="400">
     <br/>
     <br/>
     <br/>
   </li>
   <li>
     <p>Take note of the available File Drives and their corresponding letters.</p>
-    <img alt="Available drives before" src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Installing-MCU/find-sd-before.jpeg?raw=true" width="400">
+    <img alt="Available drives before" src="https://github.com/Autodesk/machine-collaboration-utility/blob/documentation/master/Asset-Storage/Wiki/Installing-MCU/find-sd-before.jpeg?raw=true" width="400">
     <br/>
     <br/>
     <br/>
   </li>
   <li>
     <p>Insert your SD card. You should see the File Explorer window create an additional icon and corresponding letter.</p>
-    <img alt="SD Card After" src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Installing-MCU/find-sd-after.jpeg?raw=true" width="400">
+    <img alt="SD Card After" src="https://github.com/Autodesk/machine-collaboration-utility/blob/documentation/master/Asset-Storage/Wiki/Installing-MCU/find-sd-after.jpeg?raw=true" width="400">
     <br/>
     <br/>
     <br/>
   </li>
   <li>
     <p>In the Win32DiskImager software, select the letter that represents your SD Card. Make sure you have the correct drive for the SD card selected.</p>
-    <img alt="Select SD Card" src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Installing-MCU/select-card.jpeg?raw=true" width="500">
+    <img alt="Select SD Card" src="https://github.com/Autodesk/machine-collaboration-utility/blob/documentation/master/Asset-Storage/Wiki/Installing-MCU/select-card.jpeg?raw=true" width="500">
     <br/>
     <br/>
     <br/>
   </li>
   <li>
     <p>Click on the folder icon and select the unzipped "mcu_vX.X.X.img" file.</p>
-    <img alt="Select SD Card" src="https://github.com/Autodesk/machine-collaboration-utility/blob/master/Asset-Storage/Wiki/Installing-MCU/select-image.jpeg?raw=true" width="500">
+    <img alt="Select SD Card" src="https://github.com/Autodesk/machine-collaboration-utility/blob/documentation/master/Asset-Storage/Wiki/Installing-MCU/select-image.jpeg?raw=true" width="500">
     <br/>
     <br/>
     <br/>
