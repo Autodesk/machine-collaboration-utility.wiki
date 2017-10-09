@@ -14,10 +14,10 @@ In order for the "Conductor" Raspberry Pi to work, it needs to know the name and
     </ol>
   </li>
   <li>From the main page ("http://conductor.local") select "Conductor___________", just to the right of the plus sign.</li>
-  <li>Add "botA" to the Conductor by adding its name, "botA" and it's endpoint "http://botA.local/v1/bots/solo" to the Player form at the bottom of the page.</li>
+  <li>Add "bot1" to the Conductor by adding its name, "bot1" and it's endpoint "http://bot1.local/v1/bots/solo" to the Player form at the bottom of the page.</li>
   <li>Click the green Add Player button.</li>
-  <li>Repeat for any additional gantries, i.e. botB, botC, botD, etc...</li>
-  <li>When you have added all of your gantries, click the green "Connect" button.  You should now see "BotA," "BotB" etc. buttons at the top of the screen.</li>
-  <li>By clicking on each of the individual gantries available at "http://conductor.local" (botA, botB, etc...), verify that each of the gantries is providing position feedback in the "POSITIONING" field.  You should see a number in the position fields.</li>
+  <li>Repeat for any additional gantries, i.e. bot2, bot3, bot4, etc...</li>
+  <li>When you have added all of your gantries, click the green "Connect" button.  You should now see "Bot1," "Bot2" etc. buttons at the top of the screen.</li>
+  <li>By clicking on each of the individual gantries available at "http://conductor.local" (bot1, bot2, etc...), verify that each of the gantries is providing position feedback in the "POSITIONING" field.  You should see a number in the position fields.</li>
   <li>In case of errors, sometimes a reboot of the software is necessary. We have built in a reset button at the bottom right of the screen. Clicking it will restart HardwareHub and refresh your page.</li>
 </ol>
